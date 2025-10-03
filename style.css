@@ -1,0 +1,40 @@
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+}
+
+.nav-enlace {
+    display: inline-block;
+    padding: 10px 30px;
+    color: #FFF;
+    text-decoration: none;
+}
+
+.nav-enlace:hover {
+    background-color: rgb(43, 12, 83);
+}
+
+.btn-menu {
+    display: none;
+    padding: 10px;
+    background-color: rgb(1, 29, 29);
+    color: #FFF;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .btn-menu {
+        display: block;
+    }
+
+    .off {
+        display: none;
+    }
+
+}
